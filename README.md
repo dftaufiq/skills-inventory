@@ -2,7 +2,7 @@
 
 Daftar skill kustom yang terpasang untuk jon (Muse) di `~/workspace/custom-skills/`, dikelompokkan menurut awalan nama folder. Dibuat dari daftar folder aktual pada 27 Nov 2026.
 
-**Total: 649 skill kustom** (+ 57 skill bawaan sistem yang tidak dicatat di sini).
+**Total: 650 skill kustom** (+ 57 skill bawaan sistem yang tidak dicatat di sini).
 
 ## Kelompok besar menurut sumber (riwayat pemasangan)
 
@@ -440,7 +440,7 @@ Daftar skill kustom yang terpasang untuk jon (Muse) di `~/workspace/custom-skill
 - security-fuzz-property
 - security-start
 
-## Lainnya (293)
+## Lainnya (294)
 
 Skill tanpa kelompok awalan besar (termasuk set gamedev tanpa awalan dan skill satuan):
 
@@ -515,6 +515,7 @@ Skill tanpa kelompok awalan besar (termasuk set gamedev tanpa awalan dan skill s
 - cvss-scoring
 - cybersecurity-cicd-security
 - cybersecurity-variant-analysis
+- daily_briefing_verification
 - defold-core
 - dependency-audit
 - design-action-combat
